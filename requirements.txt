@@ -16,5 +16,5 @@ tabulate==0.10.0
     # via edgetest
 tomlkit==0.15.2
     # via edgetest
-uv==0.13.5
+uv==0.13.10
     # via edgetest
