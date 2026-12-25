@@ -102,7 +102,7 @@ lint.select = [
 lint.ignore = [
   "complex-structure",   # Add back in later
   "docstring-tab-indentation",   # Docstring indentation. Using formatter instead.
-  "triple-single-quotes",   # Use triple single quotes. Using formatter instead.
+  "unconventional-docstring-quotes",   # Use triple single quotes. Using formatter instead.
   "indentation-with-invalid-multiple",   # Check indentation level. Using formatter instead.
   "indentation-with-invalid-multiple-comment",   # Check indentation level. Using formatter instead.
   "over-indented",   # Check indentation level. Using formatter instead.
@@ -110,7 +110,7 @@ lint.ignore = [
   "line-too-long",   # Line too long. Using formatter instead.
   "non-empty-init-module", # non-empty-init-module
   "suppressible-exception", # Use ``contextlib.suppress(FileNotFoundError)`` insetad of try - execpt - pass.
-  "if-else-block-instead-of-if-exp", # Use ternary operator instead of if-else blocks.
+  "if-else-assignment-to-same-variable", # Use ternary operator instead of if-else blocks.
   "non-pep585-annotation",  # ``typing.x`` is deprecated, use ``x`` instead
   "deprecated-import",  # ``typing.x`` is deprecated, use ``x`` instead
 ]
